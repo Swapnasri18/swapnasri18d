@@ -105,7 +105,7 @@ h1 {
 
 <div class="fire"></div>
 
-<h1>SWAPNA</h1>
+<h1>SWAPNASRI</h1>
 
 <div class="subtitle">
        Dream
