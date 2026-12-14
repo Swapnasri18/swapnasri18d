@@ -105,7 +105,7 @@ h1 {
 
 <div class="fire"></div>
 
-<h1>SWAPNASRI DEVOPS TRAINING</h1>
+<h1>DEVOPS</h1>
 
 <div class="subtitle">
     AUTOMATE • DEPLOY • INNOVATE
