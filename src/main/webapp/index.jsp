@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MAHANVIIT ✨</title>
+<title>DEOPS FIRE 🔥</title>
 
 <style>
 * {
@@ -15,140 +15,147 @@
 
 body {
     height: 100vh;
+    overflow: hidden;
     display: flex;
     justify-content: center;
     align-items: center;
-    overflow: hidden;
-    background: radial-gradient(circle at center,
-        #31105c, #100522, #02010a);
-    font-family: Georgia, serif;
-}
-
-/* Magical background */
-.stars {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    background-image:
-      radial-gradient(white 1px, transparent 1px),
-      radial-gradient(#ffb6ff 1px, transparent 1px);
-    background-size: 65px 65px, 100px 100px;
-    animation: stars 15s linear infinite;
-}
-
-@keyframes stars {
-    from { transform: translateY(0); }
-    to { transform: translateY(-100px); }
-}
-
-/* Glowing background circles */
-.glow {
-    position: absolute;
-    width: 300px;
-    height: 300px;
-    background: #bd36ff;
-    filter: blur(150px);
-    opacity: 0.5;
-    animation: pulse 3s infinite alternate;
-}
-
-@keyframes pulse {
-    from { transform: scale(0.8); }
-    to { transform: scale(1.5); }
-}
-
-/* Main name */
-h1 {
-    position: relative;
-    font-size: clamp(40px, 10vw, 100px);
-    font-weight: bold;
-    letter-spacing: 8px;
-    text-align: center;
-    color: transparent;
-    background: linear-gradient(
-        90deg,
-        #fff7ad,
-        #ff8cf4,
-        #ffffff,
-        #ffd700,
-        #ff8cf4
+    background: radial-gradient(
+        circle at bottom,
+        #8b1600,
+        #350700,
+        #080000
     );
-    background-size: 300%;
+    font-family: Arial, sans-serif;
+}
+
+/* Fire background */
+.fire {
+    position: absolute;
+    bottom: -100px;
+    width: 100%;
+    height: 80%;
+    background:
+        radial-gradient(ellipse at bottom,
+        #ffea00 0%,
+        #ff6500 25%,
+        #d90000 50%,
+        transparent 75%);
+    filter: blur(35px);
+    animation: flames 2s infinite alternate;
+}
+
+@keyframes flames {
+    0% {
+        transform: scaleY(0.8) scaleX(1);
+        opacity: 0.7;
+    }
+    100% {
+        transform: scaleY(1.3) scaleX(1.1);
+        opacity: 1;
+    }
+}
+
+/* Name styling */
+h1 {
+    z-index: 2;
+    font-size: clamp(55px, 13vw, 130px);
+    font-weight: 900;
+    letter-spacing: 10px;
+    color: #fff;
+    text-align: center;
+    background: linear-gradient(
+        180deg,
+        #fff9a0,
+        #ffcc00,
+        #ff5500,
+        #ff0000
+    );
     background-clip: text;
     -webkit-background-clip: text;
-    animation: shine 3s linear infinite,
-               floating 3s ease-in-out infinite;
-    filter: drop-shadow(0 0 15px #ff69f5)
-            drop-shadow(0 0 35px #a020f0);
+    -webkit-text-fill-color: transparent;
+
+    filter:
+        drop-shadow(0 0 10px #ffea00)
+        drop-shadow(0 0 25px #ff4500)
+        drop-shadow(0 0 50px #ff0000);
+
+    animation: fireText 1s infinite alternate;
 }
 
-@keyframes shine {
-    from { background-position: 0%; }
-    to { background-position: 300%; }
-}
-
-@keyframes floating {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-15px); }
-}
-
-/* Sparkles */
-.sparkle {
-    position: absolute;
-    color: white;
-    font-size: 22px;
-    animation: sparkle 2s infinite ease-in-out;
-}
-
-@keyframes sparkle {
-    0%, 100% {
-        opacity: 0;
-        transform: scale(0.3) rotate(0deg);
+@keyframes fireText {
+    from {
+        transform: scale(1);
+        filter: drop-shadow(0 0 15px orange)
+                drop-shadow(0 0 25px red);
     }
-    50% {
+    to {
+        transform: scale(1.05);
+        filter: drop-shadow(0 0 30px yellow)
+                drop-shadow(0 0 60px orangered);
+    }
+}
+
+/* Flying sparks */
+.spark {
+    position: absolute;
+    bottom: -10px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #ffec00;
+    box-shadow: 0 0 12px orange;
+    animation: rise 3s linear infinite;
+}
+
+@keyframes rise {
+    0% {
+        transform: translateY(0) scale(1);
         opacity: 1;
-        transform: scale(1.5) rotate(180deg);
-        text-shadow: 0 0 20px white;
+    }
+    100% {
+        transform: translateY(-100vh) scale(0);
+        opacity: 0;
     }
 }
 
 .subtitle {
     position: absolute;
-    top: 60%;
-    color: #f8caff;
-    letter-spacing: 5px;
-    font-size: 14px;
-    text-shadow: 0 0 15px #ff69f5;
+    top: 62%;
+    z-index: 2;
+    color: #ffcc55;
+    font-size: 16px;
+    letter-spacing: 7px;
+    text-shadow: 0 0 15px red;
 }
 </style>
 </head>
 
 <body>
 
-<div class="stars"></div>
-<div class="glow"></div>
+<div class="fire"></div>
 
-<h1>MAHANVIIT</h1>
+<h1>DEOPS</h1>
 
-<div class="subtitle">✦ A NAME THAT SHINES ✦</div>
+<div class="subtitle">🔥 BORN TO RULE 🔥</div>
 
 <script>
-function createSparkle() {
-    const star = document.createElement("div");
-    star.className = "sparkle";
-    star.innerHTML = "✦";
+function createSpark() {
+    const spark = document.createElement("div");
+    spark.className = "spark";
 
-    star.style.left = Math.random() * 100 + "vw";
-    star.style.top = Math.random() * 100 + "vh";
-    star.style.animationDuration =
-        (1 + Math.random() * 2) + "s";
+    spark.style.left = Math.random() * 100 + "vw";
+    spark.style.animationDuration =
+        (2 + Math.random() * 3) + "s";
 
-    document.body.appendChild(star);
+    spark.style.width = spark.style.height =
+        (2 + Math.random() * 5) + "px";
 
-    setTimeout(() => star.remove(), 3000);
+    document.body.appendChild(spark);
+
+    setTimeout(() => spark.remove(), 5000);
 }
 
-setInterval(createSparkle, 180);
+setInterval(createSpark, 80);
 </script>
 
 </body>
