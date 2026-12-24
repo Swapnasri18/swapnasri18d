@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MAHANVI SADHU🔥</title>
+<title>MAHANVI🔥</title>
 
 <style>
 * {
@@ -134,7 +134,7 @@ h1 {
 
 <div class="fire"></div>
 
-<h1>DEOPS</h1>
+<h1>MAHANVI SADHU</h1>
 
 <div class="subtitle">🔥 BORN TO RULE 🔥</div>
 
