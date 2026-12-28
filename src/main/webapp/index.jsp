@@ -4,158 +4,345 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MAHANVI🔥</title>
+<title>MAHANVI | Kids Shopping</title>
 
 <style>
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
 }
 
 body {
-    height: 100vh;
-    overflow: hidden;
+    background: #fff9f2;
+    color: #333;
+}
+
+header {
+    background: #ff70a6;
+    color: white;
+    padding: 20px 7%;
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    background: radial-gradient(
-        circle at bottom,
-        #8b1600,
-        #350700,
-        #080000
-    );
-    font-family: Arial, sans-serif;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
-/* Fire background */
-.fire {
-    position: absolute;
-    bottom: -100px;
-    width: 100%;
-    height: 80%;
-    background:
-        radial-gradient(ellipse at bottom,
-        #ffea00 0%,
-        #ff6500 25%,
-        #d90000 50%,
-        transparent 75%);
-    filter: blur(35px);
-    animation: flames 2s infinite alternate;
+.logo {
+    font-size: 30px;
+    font-weight: bold;
 }
 
-@keyframes flames {
-    0% {
-        transform: scaleY(0.8) scaleX(1);
-        opacity: 0.7;
-    }
-    100% {
-        transform: scaleY(1.3) scaleX(1.1);
-        opacity: 1;
-    }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
 }
 
-/* Name styling */
-h1 {
-    z-index: 2;
-    font-size: clamp(55px, 13vw, 130px);
-    font-weight: 900;
-    letter-spacing: 10px;
-    color: #fff;
+.cart {
+    background: white;
+    color: #ff4081;
+    padding: 10px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+}
+
+.hero {
+    padding: 65px 20px;
     text-align: center;
-    background: linear-gradient(
-        180deg,
-        #fff9a0,
-        #ffcc00,
-        #ff5500,
-        #ff0000
-    );
-    background-clip: text;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-
-    filter:
-        drop-shadow(0 0 10px #ffea00)
-        drop-shadow(0 0 25px #ff4500)
-        drop-shadow(0 0 50px #ff0000);
-
-    animation: fireText 1s infinite alternate;
+    background: linear-gradient(120deg, #ffe0ec, #d9f4ff);
 }
 
-@keyframes fireText {
-    from {
-        transform: scale(1);
-        filter: drop-shadow(0 0 15px orange)
-                drop-shadow(0 0 25px red);
-    }
-    to {
-        transform: scale(1.05);
-        filter: drop-shadow(0 0 30px yellow)
-                drop-shadow(0 0 60px orangered);
-    }
+.hero h1 {
+    font-size: 48px;
+    color: #ff4081;
 }
 
-/* Flying sparks */
-.spark {
-    position: absolute;
-    bottom: -10px;
-    width: 5px;
-    height: 5px;
-    border-radius: 50%;
-    background: #ffec00;
-    box-shadow: 0 0 12px orange;
-    animation: rise 3s linear infinite;
+.hero p {
+    font-size: 19px;
+    margin: 15px;
 }
 
-@keyframes rise {
-    0% {
-        transform: translateY(0) scale(1);
-        opacity: 1;
-    }
-    100% {
-        transform: translateY(-100vh) scale(0);
-        opacity: 0;
-    }
+.hero button {
+    background: #ff70a6;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
 }
 
-.subtitle {
-    position: absolute;
-    top: 62%;
-    z-index: 2;
-    color: #ffcc55;
-    font-size: 16px;
-    letter-spacing: 7px;
-    text-shadow: 0 0 15px red;
+.section {
+    padding: 45px 7%;
+}
+
+.section h2 {
+    text-align: center;
+    color: #ff4081;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.categories, .products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 22px;
+}
+
+.category {
+    background: #fff;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 3px 12px #ddd;
+    font-size: 20px;
+}
+
+.category span {
+    display: block;
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.product {
+    background: white;
+    border-radius: 18px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.product img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.product h3 {
+    margin: 12px 0;
+}
+
+.price {
+    color: #ff4081;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 10px;
+}
+
+.product button {
+    background: #ff70a6;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.product button:hover, .hero button:hover {
+    background: #ff4081;
+}
+
+#cartItems {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    background: #ff70a6;
+    color: white;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+@media(max-width:600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+    .hero h1 {
+        font-size: 34px;
+    }
 }
 </style>
 </head>
 
 <body>
 
-<div class="fire"></div>
+<header>
+    <div class="logo">🎀 MAHANVI</div>
 
-<h1>MAHANVI SADHU</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-<div class="subtitle">🔥 BORN TO RULE 🔥</div>
+    <button class="cart" onclick="showCart()">
+        🛒 Cart (<span id="count">0</span>)
+    </button>
+</header>
+
+<section class="hero" id="home">
+    <h1>Welcome to MAHANVI! 🌈</h1>
+    <p>Little Fashion, Big Happiness! 🧸</p>
+    <p>Discover Cute Clothes, Toys & Accessories for Kids.</p>
+    <button onclick="document.getElementById('products').scrollIntoView()">
+        Shop Now ❤️
+    </button>
+</section>
+
+<section class="section" id="categories">
+    <h2>🌟 Shop By Category</h2>
+
+    <div class="categories">
+        <div class="category"><span>👗</span>Girls Wear</div>
+        <div class="category"><span>👕</span>Boys Wear</div>
+        <div class="category"><span>👶</span>Baby Wear</div>
+        <div class="category"><span>🧸</span>Toys</div>
+        <div class="category"><span>👟</span>Shoes</div>
+    </div>
+</section>
+
+<section class="section" id="products">
+    <h2>💖 Our Best Products</h2>
+
+    <div class="products" id="productList"></div>
+</section>
+
+<section class="section" id="cartSection">
+    <h2>🛒 Your Shopping Cart</h2>
+    <div id="cartItems">
+        Your cart is empty!
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>📞 Contact MAHANVI</h2>
+    <p style="text-align:center">
+        Email: mahanvi@example.com<br><br>
+        Thank you for shopping with us! 💕
+    </p>
+</section>
+
+<footer>
+    <h2>🎀 MAHANVI Kids Shopping</h2>
+    <p>Made with ❤️ for Little Stars</p>
+    <p>© 2026 MAHANVI. All Rights Reserved.</p>
+</footer>
 
 <script>
-function createSpark() {
-    const spark = document.createElement("div");
-    spark.className = "spark";
+const products = [
+    {
+        name: "Cute Pink Frock",
+        price: 599,
+        image: "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=500"
+    },
+    {
+        name: "Kids Fashion Dress",
+        price: 799,
+        image: "https://images.unsplash.com/photo-1503919005314-30d93d07d823?w=500"
+    },
+    {
+        name: "Baby Outfit",
+        price: 499,
+        image: "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=500"
+    },
+    {
+        name: "Cute Teddy Bear",
+        price: 399,
+        image: "https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=500"
+    },
+    {
+        name: "Kids Shoes",
+        price: 699,
+        image: "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=500"
+    },
+    {
+        name: "Kids Casual Wear",
+        price: 549,
+        image: "https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?w=500"
+    }
+];
 
-    spark.style.left = Math.random() * 100 + "vw";
-    spark.style.animationDuration =
-        (2 + Math.random() * 3) + "s";
+let cart = [];
 
-    spark.style.width = spark.style.height =
-        (2 + Math.random() * 5) + "px";
+const productList = document.getElementById("productList");
 
-    document.body.appendChild(spark);
+products.forEach((product, index) => {
+    productList.innerHTML += `
+        <div class="product">
+            <img src="${product.image}" alt="${product.name}">
+            <h3>${product.name}</h3>
+            <div class="price">₹${product.price}</div>
+            <button onclick="addToCart(${index})">
+                Add to Cart 🛒
+            </button>
+        </div>
+    `;
+});
 
-    setTimeout(() => spark.remove(), 5000);
+function addToCart(index) {
+    cart.push(products[index]);
+    document.getElementById("count").innerText = cart.length;
+    renderCart();
+    alert("Product added to cart! 💖");
 }
 
-setInterval(createSpark, 80);
+function renderCart() {
+    const cartItems = document.getElementById("cartItems");
+
+    if (cart.length === 0) {
+        cartItems.innerHTML = "Your cart is empty!";
+        return;
+    }
+
+    let total = 0;
+    let html = "";
+
+    cart.forEach((item, index) => {
+        total += item.price;
+        html += `
+            <p style="margin:12px 0">
+                ${item.name} - ₹${item.price}
+                <button onclick="removeItem(${index})">
+                    ❌ Remove
+                </button>
+            </p>
+        `;
+    });
+
+    html += `
+        <hr>
+        <h3 style="margin-top:15px">
+            Total Amount: ₹${total}
+        </h3>
+    `;
+
+    cartItems.innerHTML = html;
+}
+
+function removeItem(index) {
+    cart.splice(index, 1);
+    document.getElementById("count").innerText = cart.length;
+    renderCart();
+}
+
+function showCart() {
+    document.getElementById("cartSection").scrollIntoView({
+        behavior: "smooth"
+    });
+}
 </script>
 
 </body>
